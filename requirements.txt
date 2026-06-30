@@ -1,0 +1,5 @@
+google-generativeai
+pymupdf
+tqdm
+python-dotenv
+pyyaml

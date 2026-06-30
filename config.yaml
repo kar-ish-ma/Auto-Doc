@@ -1,0 +1,16 @@
+llm:
+  model: "gemini-2.5-flash"
+  temperature: 0.0
+
+chunk:
+  chars_per_chunk: 3000
+
+storage:
+  sqlite_db: "papers.db"
+
+agents:
+  reader: {}
+  classifier: {}
+  summarizer: {}
+  synthesizer: {}
+  validator: {}
